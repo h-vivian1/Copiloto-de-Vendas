@@ -1,0 +1,20 @@
+{
+  "mercado_brasil": {
+    "total_padarias": 72000,
+    "faturamento_medio_padaria": 120000,
+    "volume_hectolitros_ano": 245000
+  },
+  "mercado_fys": {
+    "market_share_atual_padarias": 0.9,
+    "reducao_acucar_percentual": 50,
+    "produtos_foco": ["Guaraná da Amazônia", "Limão Siciliano", "Laranja-Pera"]
+  },
+  "pesos_priorizacao": {
+    "faturamento": 0.25,
+    "trafego": 0.20,
+    "concorrencia": 0.20,
+    "geladeira": 0.15,
+    "perfil": 0.10,
+    "regiao": 0.10
+  }
+}

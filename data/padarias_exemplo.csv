@@ -1,0 +1,21 @@
+id,nome,cidade,estado,faturamento_estimado,trafego_diario,concorrentes_presentes,tem_geladeira_livre,perfil_dono
+1,Padaria Real,São Paulo,SP,150000,850,Coca-Cola;Ambev,False,Tradicional
+2,Pão Dourado,São Paulo,SP,220000,1200,Coca-Cola,True,Moderno
+3,Esquina do Pão,Guarulhos,SP,80000,450,Ambev,False,Novo
+4,Padaria Estrela,Campinas,SP,350000,2100,Coca-Cola;Ambev;Dolly,False,Tradicional
+5,Bela Vista Pães,São Paulo,SP,120000,600,Nenhum,True,Novo
+6,Pão & Cia,Rio de Janeiro,RJ,190000,950,Coca-Cola,False,Moderno
+7,Sabor de Minas,Belo Horizonte,MG,140000,700,Ambev,True,Tradicional
+8,Padaria do Bairro,Osasco,SP,60000,300,Coca-Cola;Dolly,False,Tradicional
+9,Gourmet Bread,São Paulo,SP,450000,1800,Coca-Cola;Ambev,True,Moderno
+10,Cantinho Doce,Salvador,BA,110000,550,Ambev,True,Novo
+11,Pão Quentinho,Porto Alegre,RS,160000,800,Coca-Cola,False,Tradicional
+12,Padoca da Vila,São Paulo,SP,95000,500,Coca-Cola;Ambev,True,Moderno
+13,Massa Fina,Santo André,SP,180000,900,Ambev,False,Tradicional
+14,Empório dos Pães,Curitiba,PR,250000,1100,Coca-Cola,True,Moderno
+15,Pão Nosso,São Bernardo,SP,130000,650,Nenhum,True,Novo
+16,Sabor Natural,Ribeirão Preto,SP,170000,850,Coca-Cola;Ambev,False,Moderno
+17,A Fornalha,São Paulo,SP,300000,1500,Ambev,True,Tradicional
+18,Padaria União,Niterói,RJ,100000,480,Coca-Cola,False,Novo
+19,Pão da Vovó,Sorocaba,SP,145000,720,Dolly,True,Tradicional
+20,Café e Pão,São Paulo,SP,210000,1050,Coca-Cola;Ambev,True,Moderno
